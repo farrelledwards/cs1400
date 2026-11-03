@@ -15,7 +15,7 @@ drawings:
   persist: false
 ---
 
-# Functions
+# pygame
 
 ---
 layout: default
@@ -25,20 +25,11 @@ layout: default
 
 | Date | What |
 |-----------|-----------|
-| Oct 30 (Fri) | Exercises (4.1.2) <br> Quizzes (4.1) | 
-| Oct 31 | Assignment 3b code review due |
-| Nov 1 (Sun) | Assignment 4a |
-
-<br>
-<br>
-
-# Today's code
-
-### DANCE
-
+| Nov 6 (Fri) | Quiz 5.1 | 
+| Nov 7 (Sat) | Assignment 4a code review due |
+| Nov 8 (Sun) | Assignment 4b due |
 
 ---
 layout: default
 ---
 
-# Assn 4a
