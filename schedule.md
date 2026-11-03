@@ -40,17 +40,24 @@
 |🟢|Oct 29|Lecture|Lessons 4.3, 4.4|
 |🟢|Oct 30|Exercises / quizzes|Exercises (4.2.5)<br>Quizzes (4.2, 4.3)|
 |🟢|Nov 1|Assn 4a||
-||Nov 3|||
-||Nov 5|||
-||Nov 6|Exercises / quizzes||
+|🟣|Nov 3|Lecture|Lessons (Pygame) 5.1|
+|🟣|Nov 5|Lecture|Lessons (Pygame) 5.2|
+|🟣|Nov 6|Exercises / quizzes|Quiz 5.1|
 |🟢|Nov 8|Assn 4b||
-||Nov 10|||
-||Nov 12|||
-||Nov 17|||
-||Nov 19|||
-||Nov 24|||
-||Dec 1|||
-||Dec 3|||
-||Dec 8|||
-||Dec 10|||
-||Icons|🟣🟠🟤||
+|🟣|Nov 10|Lecture|Lessons (Objects) 5.3, 5.4|
+|🟣|Nov 12|Lecture|Lessons (Objects) 5.5|
+|🟣|Nov 13|Exercises / quizzes|Exercises (5.3.4, 5.3.5)<br>Quizzes (5.3, 5.4)|
+|🟣|Nov 15|Assn 5a||
+|🟠|Nov 17|Lecture|Lessons 6.1, 6.2|
+|🟠|Nov 19|Lecture|Lessons 6.3|
+|🟠|Nov 20|Exercises / quizzes|Exercise 6.1.6<br>Quizzes (6.1, 6.2)|
+|🟣|Nov 22|Assn 5b||
+|🟠|Nov 24|Lecture|Lessons 6.4, 6.5|
+|🟠|Dec 1|Lecture|Module 6 pickup|
+|🟤|Dec 3|Lecture|Lesson 7.1|
+|🟠|Dev 4|Exercises / quizzes|Exercise 6.4.6<br>Quiz 6.4|
+|🟠|Dec 6|Assn 6||
+|🟤|Dec 8|Lecture|Lesson 7.2|
+|🟤|Dec 10|Lecture|Module 7 pickup|
+|🟤|Dec 11|Assn 7||
+|🟢🟣🟠🟤|Dec 18|Exam 2||

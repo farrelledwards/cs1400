@@ -1,29 +1,38 @@
-def average(scores):
-    """Return the average of a list of numbers."""
-    return sum(scores) / len(scores)
-
-def letter_grade(avg):
-    """Convert a numeric average to a letter grade."""
-    if avg >= 90:
-        return "A"
-    elif avg >= 80:
-        return "B"
-    elif avg >= 70:
-        return "C"
-    elif avg >= 60:
-        return "D"
-    return "F"
+import student
 
 def format_report(name, scores):
     """Build one line of text summarizing a student."""
-    avg = average(scores)
-    return name + ": average " + str(avg) + " -> " + letter_grade(avg)
+    avg = student.score_average(scores)
+    return name + ": average " + str(avg) + " -> " + student.letter_grade(avg)
 
 def main():
-    student_names = ["Ada", "Grace", "Linus", "Mork"]
-    student_scores = [[95, 88, 92, 89], [72, 85, 78, 81], [55, 62, 48, 0], [25, 53, 68, 81]]
+    students = []
 
-    for i in range(4):
-        print(format_report(student_names[i], student_scores[i]))
+    new_student = student.Student()
+    new_student.name = "Ada"
+    new_student.scores = [95, 88, 92, 89]
+    students.append(new_student)
+
+    new_student = student.Student()
+    new_student.name = "Grace"
+    new_student.scores = [72, 85, 78, 81]
+    students.append(new_student)
+
+    new_student = student.Student()
+    new_student.name = "Linus"
+    new_student.scores = [55, 62, 48, 0]
+    students.append(new_student)
+
+    new_student = student.Student()
+    new_student.name = "Mork"
+    new_student.scores = [25, 53, 68, 81]
+    students.append(new_student)
+
+    for s in students:
+        print(format_report(s.name, s.scores))
+
+    print(students[0].scores)
+    student.add_grade(students[0], 99)
+    print(students[0].scores)
 
 main()

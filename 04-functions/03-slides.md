@@ -21,10 +21,6 @@ drawings:
 layout: default
 ---
 
----
-layout: default
----
-
 # Status
 
 | Date | What |

@@ -12,3 +12,6 @@
 * 3.3.6 isn’t stack and heap  
 * Not sure I love things like assn3a where it dictates how many print or if elif statements.  This can be clear.  
 * Assn3b is very difficult and a big jump up.  Don’t like that change.  
+
+* Assn2b - abs is mentioned in hints and common errors, but is required in the rubric.
+* Pluralization - need it, just add an s, the paper rubric requires proper pluralization which it shouldn't.  The video allows for garbage.
