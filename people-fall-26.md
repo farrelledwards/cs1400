@@ -4,10 +4,12 @@
 |-------------|---------------------------------------------------------------------------------------------------|
 | Alysia      | A lee sia                                                                                         |
 | River       | Alaska                                                                                            |
-| Ross        |                                                                                                   |
+| Ross        | Purple hair.                                                                                      |
 | Omar        |                                                                                                   |
 | Drayton     | red hair                                                                                          |
 | Sarah       | import math didn’t work<br>Dad in Provo (who travels).  Calls him at 4p on Saturday.  Works hard. |
 | Ethan       | confusing way of constructing the class<br>Join the experiment of moving homework closer          |
 | Jeremiah    | joining the experiment                                                                            |
 | Alex Vaughn | Very behind.  Promised a C if he crushes it and doesn’t miss anything else.                       |
+| Harrison    | Ultimate frisbee player                                                                           |
+

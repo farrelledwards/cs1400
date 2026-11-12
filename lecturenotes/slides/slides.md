@@ -15,7 +15,7 @@ drawings:
   persist: false
 ---
 
-# pygame
+# Object functionality
 
 ---
 layout: default
@@ -23,17 +23,13 @@ layout: default
 
 # Code
 
-**chicken**
+kazoo
 
 # Status
 
 | Date | What |
 |-----------|-----------|
-| Nov 6 (Fri) | Quiz 5.1 | 
-| Nov 7 (Sat) | Assignment 4a code review due |
-| Nov 8 (Sun) | Assignment 4b due |
-
----
-layout: default
----
+| Nov 13 (Fri) | Exercises: 5.3.4, 5.3.5<br>Quizzes: 5.3, 5.4  | 
+| Nov 14 (Sat) | Assignment 4b code review due |
+| Nov 15 (Sun) | Assignment 5a due |
 

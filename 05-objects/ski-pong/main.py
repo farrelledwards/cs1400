@@ -1,6 +1,6 @@
 import pygame
 import constants
-from paddles import setup_paddles, move_paddle
+from paddles import setup_paddles
 from position import get_screen_pos
 from ball import setup_ball, move_ball
 
@@ -39,13 +39,13 @@ def main():
         if not game_over:
             keys = pygame.key.get_pressed()
             if keys[pygame.K_UP]:
-                move_paddle(paddles.right, -1)
+                paddles.right.move(-1)
             if keys[pygame.K_DOWN]:
-                move_paddle(paddles.right, 1)
+                paddles.right.move(1)
             if keys[pygame.K_w]:
-                move_paddle(paddles.left, -1)
+                paddles.left.move(-1)
             if keys[pygame.K_s]:
-                move_paddle(paddles.left, 1)
+                paddles.left.move(1)
 
             # Update the Game State
             move_ball(ball)
