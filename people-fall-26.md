@@ -12,4 +12,5 @@
 | Jeremiah    | joining the experiment                                                                            |
 | Alex Vaughn | Very behind.  Promised a C if he crushes it and doesn’t miss anything else.                       |
 | Harrison    | Ultimate frisbee player                                                                           |
+| Ty | Told him I would forgive his late penalties.  Dealing with depression. Has used AI to do his assignments. |
 
