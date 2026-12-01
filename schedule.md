@@ -24,7 +24,7 @@
 | 🔵       | Oct 4  | Assn 2a             |                                                                              |
 | 🔵       | Oct 5  | Exercises / quizzes | Exercises (2.5.2, 2.6.1, 2.6.3, 2.6.5)<br>Quizzes (2.4, 2.5, 2.6)            |
 | 🟡       | Oct 6  | Lecture             | Lessons 3.2, 3.3                                                             |
-| ⚫       | Oct 8  | No class            |                                                                              |
+| ⚫       | Oct 8  | NO CLASS            |                                                                              |
 | 🟡       | Oct 9  | Exercises / quizzes | Exercises (3.1.1, 3.1.3, 3.1.5, 3.1.6, 3.2.1-a/b)<br>Quizzes (3.1, 3.2, 3.3) |
 | 🔵       | Oct 11 | Assn 2b             |                                                                              |
 | 🟡       | Oct 13 | Lecture             | Lessons 3.4, 3.5a                                                            |
@@ -52,8 +52,8 @@
 | 🟠       | Nov 19 | Lecture             | Lessons 6.3                                                                  |
 | 🟠       | Nov 20 | Exercises / quizzes | Exercise 6.1.6<br>Quizzes (6.1, 6.2)                                         |
 | 🟣       | Nov 22 | Assn 5b             |                                                                              |
-| 🟠       | Nov 24 | Lecture             | Lessons 6.4, 6.5                                                             |
-| 🟠       | Dec 1  | Lecture             | Module 6 pickup                                                              |
+| ⚫       | Nov 24 | NO CLASS            |                                                                              |
+| 🟠       | Dec 1  | Lecture             | Lessons 6.4, 6.5                                                             |
 | 🟤       | Dec 3  | Lecture             | Lesson 7.1                                                                   |
 | 🟠       | Dev 4  | Exercises / quizzes | Exercise 6.4.6<br>Quiz 6.4                                                   |
 | 🟠       | Dec 6  | Assn 6              |                                                                              |

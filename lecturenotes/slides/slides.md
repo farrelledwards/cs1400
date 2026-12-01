@@ -19,17 +19,35 @@ drawings:
 
 ---
 layout: default
+class: leading-[1.1]
 ---
 
-# Code
-
-kazoo
+# Code:  "frosty"
 
 # Status
+<div class="leading-none">
 
-| Date | What |
-|-----------|-----------|
-| Nov 13 (Fri) | Exercises: 5.3.4, 5.3.5<br>Quizzes: 5.3, 5.4  | 
-| Nov 14 (Sat) | Assignment 4b code review due |
-| Nov 15 (Sun) | Assignment 5a due |
+| Date         | What                                 |
+|--------------|--------------------------------------|
+| Dec 4 (Fri)  | Exercises: 6.4.6 -- Quizzes: 6.4     |
+| Dec 5 (Sat)  | Assn 5b code review due              |
+| Dec 6 (Sun)  | Assn 6 due                           |
+| Dec 11 (Fri) | Assn 6 code review due               |
+| Dec 11 (Fri) | Assn 7 due                           |
+| Dec 12 (Sat) | Coaching center closed for the break |
+| Dec 13 (Sun) | Code Reviews Evaluation due          |
+| Dec 18 (Fri) | Final exam due (proctorio)           |
+</div>
+
+---
+layout: image
+image: https://i.sstatic.net/JDj3r.png
+backgroundSize: contain
+---
+
+---
+layout: image
+image: https://cdn.prod.website-files.com/6308b9e1771b56be92fe7491/641873c631076ea3b4f46f1f_uml-class-diagram.png
+backgroundSize: contain
+---
 
